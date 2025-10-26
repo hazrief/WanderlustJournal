@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paris, France | Wanderlust Journal</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Wanderlust Journal</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="destinations.html">Destinations</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="tips.html">Travel Tips</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="destination-page">
+    <section class="dest-hero">
+      <!-- Image is taken from istockphoto.com -->
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80" alt="Eiffel Tower in Paris at sunset">
+      <h2>Paris, France</h2>
+      <p>The City of Love, light-cafés, museums, riverside walks, and timeless architecture.</p>
+    </section>
+
+    <section class="dest-highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>Sunrise views at Trocadéro (Eiffel Tower)</li>
+        <li>Louvre &amp; Musée d’Orsay art collections</li>
+        <li>Seine river walk &amp; bookstalls</li>
+      </ul>
+    </section>
+
+    <section class="dest-facts">
+      <h3>Quick Facts</h3>
+      <table class="facts-table">
+        <tr><th>Best Time</th><td>Apr–Jun, Sep–Oct</td></tr>
+        <tr><th>Currency</th><td>Euro (EUR)</td></tr>
+        <tr><th>Must-Try</th><td>Croissants, macarons, steak frites</td></tr>
+        <tr><th>Tip</th><td>Book major museums online to skip queues</td></tr>
+      </table>
+    </section>
+
+    <!-- Image is taken from istockphoto.com -->
+    <section class="mini-gallery">
+      <img src="https://media.istockphoto.com/id/530162607/photo/beautiful-view-of-paris.jpg?s=2048x2048&w=is&k=20&c=rsAE_xqYG7JX8A-B2bZcRDyyikuyBeFPEA612AjtrKs=" alt="Paris café street">
+      <img src="https://media.istockphoto.com/id/2229404944/photo/louvre-museum-visitors-in-sculpture-gallery-hall-30-may-2025-paris-france.jpg?s=2048x2048&w=is&k=20&c=ddyDb0Na3XyyxMfdV6i0B_ZET28FJdtjsrHeJ-uMyV0=" alt="Louvre glass pyramid">
+      <img src="https://media.istockphoto.com/id/1810482504/photo/the-famous-outdoor-booksellers-in-paris.jpg?s=2048x2048&w=is&k=20&c=4lBaaekVW8aflbDokjI5BFntIquIUt01jxQrEqdAylA=" alt="Seine river at dusk">
+    </section>
+  </main>
+
+  <!-- Floating hearts animation adapted from open CSS effect; customized for Wanderlust Journal -->
+
+  <script>
+    let lastTime = 0;
+    document.addEventListener("mousemove", e => {
+
+      const heart = document.createElement("span");
+      heart.classList.add("heart");
+      heart.style.left = e.pageX + "px";
+      heart.style.top = e.pageY + "px";
+      const size = Math.random() * 20 + 10;
+      heart.style.width = size + "px";
+      heart.style.height = size + "px";
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 2000);
+    });
+</script>
+
+  <footer>
+    <p>&copy; 2025 Wanderlust Journal. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Wanderlust Journal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Wanderlust Journal</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="tips.html">Travel Tips</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-hero">
+      <h2>Contact Us</h2>
+      <p>Have a question or a suggestion? Send us a message.</p>
+    </section>
+
+    <section class="contact-grid">
+      <div class="contact-info">
+        <h3>Reach us</h3>
+        <p>Email: wanderlust.journal@umcced.com</p>
+        <p>Location: Kuala Lumpur, MY</p>
+        <p>Hours: Mon-Fri, 9:00-17:00</p>
+      </div>
+
+<form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); window.location.href='thankyou.html';">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" placeholder="Message subject">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Type your message..." required></textarea>
+
+        <button type="submit" class="btn-submit" onclick="window.location.href='thankyou.html'">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Wanderlust Journal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
